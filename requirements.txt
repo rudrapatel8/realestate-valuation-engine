@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+SQLAlchemy
+python-dotenv
+fastapi
+uvicorn[standard]
